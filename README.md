@@ -51,5 +51,5 @@ Built an automatic street light system using sensors for energy-efficient lighti
 ## Contact
 
 📧 Email: raveenasiri2004@gmail.com  
-🔗 LinkedIn: https://linkedin.com/in/raveenasirigamalla  
+🔗 LinkedIn: https://linkedin.com/in/sirigamallaraveena 
 💻 GitHub: https://github.com/veena0512
